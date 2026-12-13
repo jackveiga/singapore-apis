@@ -59,6 +59,7 @@ API | Description | Auth | HTTPS | Link |
 | **OCBC GIRO Sign Up** | Faster bill payments with GIRO Sign Up API | `OAuth2` | Yes | [View](https://api.ocbc.com/store/site/pages/api_documentation.jag?name=Transactional_DirectDebitAuthorization) |
 | **OCBC Pay Anyone** | Send money securely from your OCBC deposit account to anyone | `OAuth2` | Yes | [View](https://api.ocbc.com/store/site/pages/api_documentation.jag?name=Transactional_PayAnyone) |
 | **CurrencyScoop** | Worldwide Currency Rates and Conversion API | `api_key` | Yes | [View](https://currencyscoop.com/api-documentation) |
+| **Numbers.sg** | Singapore SORA, T-bill, savings bond, COE, CPF, tax and SGD exchange-rate data, each with its source and date | `No` | Yes | [View](https://numbers.sg/developers/) |
 
 ### Transportation
 
